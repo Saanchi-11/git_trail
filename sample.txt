@@ -1,0 +1,2 @@
+We are going to create sample text for git training.
+This is line number 2.
